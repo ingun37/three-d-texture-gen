@@ -11,8 +11,7 @@ class TestGrayscaleProgression(unittest.TestCase):
             shutil.rmtree(self.test_output_dir)
 
     def tearDown(self):
-        if os.path.exists(self.test_output_dir):
-            shutil.rmtree(self.test_output_dir)
+        pass
 
     @patch('builtins.input')
     def test_create_grayscale_progression_success(self, mock_input):
